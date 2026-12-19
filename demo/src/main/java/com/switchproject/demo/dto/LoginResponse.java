@@ -1,21 +1,28 @@
 package com.switchproject.demo.dto;
 
 public class LoginResponse {
+
+    private String accessToken;
+    private String role;
+
+    public LoginResponse(String accessToken, String role) {
+        this.accessToken = accessToken;
+        this.role = role;
+    }
+
     public String getAccessToken() {
-        return AccessToken;
+        return accessToken;
     }
 
     public void setAccessToken(String accessToken) {
-        this.AccessToken = accessToken;
+        this.accessToken = accessToken;
     }
 
-    private String AccessToken;
-
-    public LoginResponse(String token){
-        this.AccessToken = token;
-
+    public String getRole() {
+        return role;
     }
 
-
-
+    public void setRole(String role) {
+        this.role = role;
+    }
 }

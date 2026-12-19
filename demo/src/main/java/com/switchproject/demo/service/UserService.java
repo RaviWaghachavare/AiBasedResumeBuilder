@@ -130,7 +130,10 @@ public class UserService {
                     jwtUtil.generateToken(user.get().getEmail());
 
             return ResponseEntity.ok(
-                    new LoginResponse(token)
+                    new LoginResponse(
+                            token,
+                            user.get().getRole().name()
+                    )
             );
         }
 
