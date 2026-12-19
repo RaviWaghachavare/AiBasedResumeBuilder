@@ -40,7 +40,7 @@ public class UserService {
 
         if (userRepo.findByEmail(email).isPresent()) {
             return ResponseEntity.status(HttpStatus.CONFLICT)
-                    .body("Email already exists");
+                    .body("Email already exists!!!");
         }
 
         String otp = otpService.generateOtp(email);
