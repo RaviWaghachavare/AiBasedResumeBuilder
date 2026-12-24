@@ -20,7 +20,7 @@ public class GlobalExceptionHandler {
                 .stream()
                 .map(error -> error.getDefaultMessage())
                 .findFirst()
-                .orElse("Validation failed");
+                .orElse("Validation failed.");
 
         ErrorResponse error = new ErrorResponse(
                 HttpStatus.BAD_REQUEST.value(),
