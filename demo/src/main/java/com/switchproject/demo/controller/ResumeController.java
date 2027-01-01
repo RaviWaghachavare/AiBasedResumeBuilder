@@ -22,6 +22,7 @@ public class ResumeController {
         this.resumeService = resumeService;
     }
 
+    @GetMapping
     public ResponseEntity<List<ResumeResponse>> getMyResumes(
             Authentication authentication) {
 
